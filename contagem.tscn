@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://4m5m88t8rf8j"]
+
+[ext_resource type="Texture2D" uid="uid://cptiqxo4qbmyl" path="res://assets/contagem limpa.png" id="1_ll3fj"]
+[ext_resource type="Script" uid="uid://vxtii3pfcks1" path="res://contagem.gd" id="1_voqex"]
+[ext_resource type="Shader" uid="uid://d2v3skv2fv6vb" path="res://contagem.gdshader" id="2_b0i8j"]
+[ext_resource type="FontFile" uid="uid://choih65b4geug" path="res://assets/fonts/BarlowSemiCondensed-Bold.ttf" id="3_voqex"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_platf"]
+shader = ExtResource("2_b0i8j")
+shader_parameter/glow_color = Color(0.42352942, 0.8980392, 0.14509805, 0.69803923)
+shader_parameter/blur_size = 4.0
+
+[node name="Contagem" type="Control" unique_id=1127768434]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_voqex")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=559198317]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ll3fj")
+
+[node name="LabelPrepare" type="Label" parent="." unique_id=1887168707]
+layout_mode = 0
+offset_top = -400.0
+offset_right = 1080.0
+offset_bottom = 1520.0
+theme_override_colors/font_color = Color(0.42352942, 0.8980392, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_voqex")
+theme_override_font_sizes/font_size = 30
+text = "PREPARE-SE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelGlow" type="Label" parent="." unique_id=161413490]
+material = SubResource("ShaderMaterial_platf")
+layout_mode = 0
+offset_right = 1080.0
+offset_bottom = 1920.0
+theme_override_colors/font_color = Color(0.42352942, 0.8980392, 0.14509805, 0.2509804)
+theme_override_colors/font_outline_color = Color(0.42352942, 0.8980392, 0.14509805, 0.69803923)
+theme_override_constants/outline_size = 0
+theme_override_fonts/font = ExtResource("3_voqex")
+theme_override_font_sizes/font_size = 500
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelNumero" type="Label" parent="." unique_id=1687183979]
+layout_mode = 0
+offset_right = 1080.0
+offset_bottom = 1920.0
+theme_override_colors/font_color = Color(0.42352942, 0.8980392, 0.14509805, 1)
+theme_override_colors/font_outline_color = Color(0.42352942, 0.8980392, 0.14509805, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_voqex")
+theme_override_font_sizes/font_size = 500
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1

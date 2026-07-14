@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://b4dcvuyl8aeu1"]
+
+[ext_resource type="Script" uid="uid://gc1y0h8uy1x1" path="res://objetos/bola.gd" id="1_1s5nj"]
+[ext_resource type="Shader" uid="uid://gs8lnrsa4g4d" path="res://BolaAura.gdshader" id="1_s1msw"]
+[ext_resource type="Shader" uid="uid://d1fn2ug25va46" path="res://jogo.gdshader" id="2_1s5nj"]
+[ext_resource type="Shader" uid="uid://b66862btxylo6" path="res://clicada.gdshader" id="4_cdaur"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2h10h"]
+bg_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+corner_radius_top_left = 75
+corner_radius_top_right = 75
+corner_radius_bottom_right = 75
+corner_radius_bottom_left = 75
+corner_detail = 20
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_evvns"]
+shader = ExtResource("1_s1msw")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pksm7"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nm5h4"]
+shader = ExtResource("2_1s5nj")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kt0tc"]
+shader = ExtResource("4_cdaur")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yq54j"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1ap6j"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qn35j"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8c340"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_45nkh"]
+
+[node name="Bola" type="Control" unique_id=1790935715]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_1s5nj")
+
+[node name="Normal" type="Panel" parent="." unique_id=1008400544]
+layout_mode = 0
+offset_right = 150.0
+offset_bottom = 150.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_2h10h")
+
+[node name="Aura" type="Panel" parent="." unique_id=140434893]
+visible = false
+material = SubResource("ShaderMaterial_evvns")
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 200.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pksm7")
+
+[node name="Glow" type="Panel" parent="." unique_id=653900332]
+visible = false
+material = SubResource("ShaderMaterial_nm5h4")
+layout_mode = 0
+offset_right = 150.0
+offset_bottom = 150.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pksm7")
+
+[node name="Clicada" type="Panel" parent="." unique_id=334190601]
+visible = false
+material = SubResource("ShaderMaterial_kt0tc")
+layout_mode = 0
+offset_right = 150.0
+offset_bottom = 150.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pksm7")
+
+[node name="Botao" type="Button" parent="." unique_id=1923003832]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 17.0
+offset_right = 102.0
+offset_bottom = 103.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yq54j")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_1ap6j")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_qn35j")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_8c340")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_45nkh")

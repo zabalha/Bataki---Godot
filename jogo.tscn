@@ -1,0 +1,240 @@
+[gd_scene format=3 uid="uid://cvecx156nvfky"]
+
+[ext_resource type="Texture2D" uid="uid://cptiqxo4qbmyl" path="res://assets/contagem limpa.png" id="1_kxg5b"]
+[ext_resource type="Script" uid="uid://c7xmuf8mqq0ca" path="res://jogo.gd" id="1_yq54j"]
+[ext_resource type="PackedScene" uid="uid://b4dcvuyl8aeu1" path="res://objetos/bola.tscn" id="2_evvns"]
+[ext_resource type="FontFile" uid="uid://dk5qj2yubd0rv" path="res://assets/fonts/BarlowSemiCondensed-Black.ttf" id="4_1ap6j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2h10h"]
+bg_color = Color(0.1254902, 0.1254902, 0.1254902, 0.8)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.1254902, 0.1254902, 0.1254902, 0.8)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_platf"]
+bg_color = Color(0.42352942, 0.8980392, 0.14509805, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[node name="Jogo" type="Control" unique_id=2071054114]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yq54j")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=1221725821]
+layout_mode = 0
+offset_right = 1080.0
+offset_bottom = 1920.0
+texture = ExtResource("1_kxg5b")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Grade" type="Control" parent="." unique_id=977910820]
+anchors_preset = 0
+offset_right = 1080.0
+offset_bottom = 1920.0
+
+[node name="Bola" parent="Grade" unique_id=1790935715 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 250.0
+offset_top = 760.0
+offset_right = 400.0
+offset_bottom = 910.0
+
+[node name="Bola2" parent="Grade" unique_id=441730923 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 450.0
+offset_top = 760.0
+offset_right = 600.0
+offset_bottom = 910.0
+
+[node name="Bola3" parent="Grade" unique_id=386342302 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 650.0
+offset_top = 760.0
+offset_right = 800.0
+offset_bottom = 910.0
+
+[node name="Bola4" parent="Grade" unique_id=1865406091 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 250.0
+offset_top = 960.0
+offset_right = 400.0
+offset_bottom = 1110.0
+
+[node name="Bola5" parent="Grade" unique_id=1785741127 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 450.0
+offset_top = 960.0
+offset_right = 600.0
+offset_bottom = 1110.0
+
+[node name="Bola6" parent="Grade" unique_id=2080954448 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 650.0
+offset_top = 960.0
+offset_right = 800.0
+offset_bottom = 1110.0
+
+[node name="Bola7" parent="Grade" unique_id=1725209880 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 250.0
+offset_top = 1150.0
+offset_right = 400.0
+offset_bottom = 1300.0
+
+[node name="Bola8" parent="Grade" unique_id=234084602 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 450.0
+offset_top = 1150.0
+offset_right = 600.0
+offset_bottom = 1300.0
+
+[node name="Bola9" parent="Grade" unique_id=671272329 instance=ExtResource("2_evvns")]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 650.0
+offset_top = 1150.0
+offset_right = 800.0
+offset_bottom = 1300.0
+
+[node name="Timer" type="Timer" parent="." unique_id=449352574]
+wait_time = 1.5
+autostart = true
+
+[node name="TimerTempo" type="Timer" parent="." unique_id=429298994]
+autostart = true
+
+[node name="PainelPontos" type="Panel" parent="." unique_id=477148069]
+layout_mode = 0
+offset_left = 262.0
+offset_top = 520.0
+offset_right = 502.0
+offset_bottom = 612.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_2h10h")
+
+[node name="LabelTitulo" type="Label" parent="PainelPontos" unique_id=1820996531]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = 67.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("4_1ap6j")
+theme_override_font_sizes/font_size = 18
+text = "PONTOS"
+
+[node name="LabelPontos" type="Label" parent="PainelPontos" unique_id=2123629521]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 40.0
+offset_right = 52.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(0.42352942, 0.8980392, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("4_1ap6j")
+theme_override_font_sizes/font_size = 40
+text = "0"
+
+[node name="PainelTempo" type="Panel" parent="." unique_id=45569556]
+layout_mode = 0
+offset_left = 532.0
+offset_top = 522.0
+offset_right = 772.0
+offset_bottom = 614.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_2h10h")
+
+[node name="LabelTempo" type="Label" parent="PainelTempo" unique_id=601073317]
+layout_mode = 0
+offset_left = 178.0
+offset_top = 7.0
+offset_right = 238.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("4_1ap6j")
+theme_override_font_sizes/font_size = 18
+text = "TEMPO"
+
+[node name="LabelContador" type="Label" parent="PainelTempo" unique_id=1790254068]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 38.0
+offset_right = 232.0
+offset_bottom = 86.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_1ap6j")
+theme_override_font_sizes/font_size = 40
+text = "0s"
+
+[node name="LabeltituloSequencia" type="Label" parent="." unique_id=1135086984]
+layout_mode = 0
+offset_left = 383.0
+offset_top = 671.0
+offset_right = 500.0
+offset_bottom = 700.0
+theme_override_colors/font_color = Color(0.61960787, 0.61960787, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("4_1ap6j")
+theme_override_font_sizes/font_size = 24
+text = "Sequencia: "
+
+[node name="LabelSequencia" type="Label" parent="." unique_id=667056688]
+layout_mode = 0
+offset_left = 502.0
+offset_top = 674.0
+offset_right = 533.0
+offset_bottom = 703.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_1ap6j")
+theme_override_font_sizes/font_size = 24
+text = "0"
+
+[node name="PainelMultiplicador" type="Panel" parent="." unique_id=668977773]
+layout_mode = 0
+offset_left = 530.0
+offset_top = 681.0
+offset_right = 560.0
+offset_bottom = 699.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_platf")
+
+[node name="LabelMultiplicador" type="Label" parent="PainelMultiplicador" unique_id=1856731010]
+layout_mode = 0
+offset_left = 6.0
+offset_top = -4.0
+offset_right = 25.0
+offset_bottom = 19.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "x2"
+
+[node name="LabelCombo" type="Label" parent="." unique_id=1820823842]
+visible = false
+modulate = Color(1, 1, 1, 0.47058824)
+layout_mode = 0
+offset_left = 336.0
+offset_top = 1083.0
+offset_right = 611.0
+offset_bottom = 1152.0
+theme_override_colors/font_color = Color(0.42352942, 0.8980392, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("4_1ap6j")
+theme_override_font_sizes/font_size = 50
+text = "COMBO X2!"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="TimerTempo" to="." method="_on_timer_tempo_timeout"]

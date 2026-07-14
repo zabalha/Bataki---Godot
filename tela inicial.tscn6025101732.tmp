@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://c4qqbqjuo6qb3"]
+
+[ext_resource type="Script" uid="uid://bd84a0fdeujpn" path="res://tela_inicial.gd" id="1_7e3jp"]
+[ext_resource type="Texture2D" uid="uid://bpd5qw4melchd" path="res://assets/tela inicial.png" id="2_0kg1w"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0kg1w"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ene3f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_prakw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n376h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rk5dx"]
+
+[node name="TelaInicial" type="Control" unique_id=1708753695]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7e3jp")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=525497962]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_0kg1w")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BotaoJogar" type="Button" parent="." unique_id=3687371]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.026
+offset_left = 238.0
+offset_top = 1130.0
+offset_right = 838.0
+offset_bottom = 1280.08
+theme_override_styles/normal = SubResource("StyleBoxEmpty_0kg1w")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_ene3f")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_prakw")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_n376h")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rk5dx")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="BotaoJogar" to="." method="_on_botao_jogar_pressed"]

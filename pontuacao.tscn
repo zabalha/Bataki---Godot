@@ -1,0 +1,224 @@
+[gd_scene format=3 uid="uid://cjsbt0susk1nf"]
+
+[ext_resource type="Script" uid="uid://cad3ywkaguwfv" path="res://pontuacao.gd" id="1_df7fe"]
+[ext_resource type="Texture2D" uid="uid://cptiqxo4qbmyl" path="res://assets/contagem limpa.png" id="2_igwf7"]
+[ext_resource type="FontFile" uid="uid://dk5qj2yubd0rv" path="res://assets/fonts/BarlowSemiCondensed-Black.ttf" id="3_2kivf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_platf"]
+bg_color = Color(0.39607844, 0.84705883, 0.18039216, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pksm7"]
+bg_color = Color(0.39607844, 0.84705883, 0.18039216, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2h10h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_platf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_igwf7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pksm7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nm5h4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_04nvu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nm5h4"]
+bg_color = Color(0.011764706, 0, 0.007843138, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_omm7o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pew7s"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4cug3"]
+
+[node name="pontuacao" type="Control" unique_id=1012071361]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_df7fe")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=1003667318]
+layout_mode = 0
+offset_right = 1080.0
+offset_bottom = 1920.0
+texture = ExtResource("2_igwf7")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="LabelMensagem" type="Label" parent="." unique_id=548669131]
+layout_mode = 0
+offset_left = 374.0
+offset_top = 357.0
+offset_right = 764.0
+offset_bottom = 393.0
+theme_override_colors/font_color = Color(0.42352942, 0.8980392, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_2kivf")
+theme_override_font_sizes/font_size = 30
+text = "MANDOU MUITO BEM, JOGADOR !"
+horizontal_alignment = 1
+
+[node name="LabelTituloPontuacao" type="Label" parent="." unique_id=152218240]
+layout_mode = 0
+offset_left = 445.0
+offset_top = 427.0
+offset_right = 661.0
+offset_bottom = 469.0
+theme_override_colors/font_color = Color(0.61960787, 0.61960787, 0.61960787, 1)
+theme_override_font_sizes/font_size = 30
+text = "Sua Pontuação"
+horizontal_alignment = 1
+
+[node name="LabelPontuacaoFinal" type="Label" parent="." unique_id=26623309]
+layout_mode = 0
+offset_left = 389.0
+offset_top = 437.0
+offset_right = 694.0
+offset_bottom = 677.0
+theme_override_colors/font_color = Color(0.42352942, 0.8980392, 0.14509805, 1)
+theme_override_fonts/font = ExtResource("3_2kivf")
+theme_override_font_sizes/font_size = 200
+text = "350"
+
+[node name="LabelTituloRanking" type="Label" parent="." unique_id=186092598]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 707.0
+offset_right = 428.0
+offset_bottom = 743.0
+theme_override_colors/font_color = Color(0.61960787, 0.61960787, 0.61960787, 1)
+theme_override_fonts/font = ExtResource("3_2kivf")
+theme_override_font_sizes/font_size = 30
+text = "RANKING - Top 10"
+
+[node name="PainelRanking" type="Panel" parent="." unique_id=1878555377]
+layout_mode = 0
+offset_left = 188.0
+offset_top = 694.0
+offset_right = 875.0
+offset_bottom = 1613.0
+
+[node name="ScrollRanking" type="ScrollContainer" parent="PainelRanking" unique_id=560276045]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 63.0
+offset_right = 16.0
+offset_bottom = 63.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ListaRanking" type="VBoxContainer" parent="PainelRanking/ScrollRanking" unique_id=1708723516]
+layout_mode = 2
+
+[node name="LinhaRanking" type="Panel" parent="PainelRanking/ScrollRanking/ListaRanking" unique_id=1736889425]
+custom_minimum_size = Vector2(620, 70)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_platf")
+
+[node name="LabelNome" type="Label" parent="PainelRanking/ScrollRanking/ListaRanking/LinhaRanking" unique_id=1552223210]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 40.0
+offset_bottom = 470.0
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0, 0.003921569, 0, 1)
+theme_override_fonts/font = ExtResource("3_2kivf")
+theme_override_font_sizes/font_size = 35
+
+[node name="LabelPontuacao" type="Label" parent="PainelRanking/ScrollRanking/ListaRanking/LinhaRanking" unique_id=1781231162]
+layout_mode = 0
+offset_left = 493.0
+offset_top = 15.0
+offset_right = 593.0
+offset_bottom = 57.0
+theme_override_colors/font_color = Color(0, 0.003921569, 0, 1)
+theme_override_fonts/font = ExtResource("3_2kivf")
+theme_override_font_sizes/font_size = 35
+horizontal_alignment = 2
+
+[node name="PainelBotaoJogar" type="Panel" parent="." unique_id=1333165096]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 1620.0
+offset_right = 521.0
+offset_bottom = 1670.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pksm7")
+
+[node name="BotaoJogarNovamente" type="Button" parent="PainelBotaoJogar" unique_id=1700225332]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/font_focus_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/font_pressed_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/font_hover_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/icon_normal_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/icon_focus_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/icon_pressed_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/icon_hover_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.023529412, 0, 0.023529412, 1)
+theme_override_fonts/font = ExtResource("3_2kivf")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2h10h")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_platf")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_igwf7")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_pksm7")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_nm5h4")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_04nvu")
+text = "JOGAR DE NOVO"
+
+[node name="PainelBotaoInicio" type="Panel" parent="." unique_id=151806114]
+layout_mode = 0
+offset_left = 588.0
+offset_top = 1620.0
+offset_right = 765.0
+offset_bottom = 1670.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_nm5h4")
+
+[node name="BotaoInicio" type="Button" parent="PainelBotaoInicio" unique_id=1562202654]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("3_2kivf")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_omm7o")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_pew7s")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_4cug3")
+text = "Início"
+
+[connection signal="pressed" from="PainelBotaoJogar/BotaoJogarNovamente" to="." method="_on_botao_jogar_novamente_pressed"]
+[connection signal="pressed" from="PainelBotaoInicio/BotaoInicio" to="." method="_on_botao_inicio_pressed"]
