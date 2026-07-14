@@ -50,7 +50,7 @@ A integração com o banco foi realizada utilizando o plugin Godot SQLite.
 - O projeto foi desenvolvido utilizando Godot Engine 4.7 pela facilidade de gerenciamento de cenas, criação de interfaces e suporte multiplataforma.
 - A estrutura do projeto foi organizada utilizando cenas (`.tscn`) separadas e scripts (`.gd`) independentes para facilitar manutenção e evolução.
 - SQLite foi escolhido como banco de dados por ser uma solução leve, local e sem necessidade de servidor externo.
-- A entrada do jogador foi implementada considerando interação via mouse e dispositivos touchscreen.
+- A entrada do jogador foi implementada considerando interação via mouse.
 - A persistência dos dados permite armazenar informações da partida para consulta posterior.
 
 ## Estrutura do projeto
